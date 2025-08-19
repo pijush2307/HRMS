@@ -22,6 +22,7 @@
   "currency",
   "section_break_7",
   "base",
+  "leave_encashment_amount_per_day",
   "column_break_9",
   "variable",
   "amended_from",
@@ -206,6 +207,13 @@
    "fieldtype": "Section Break",
    "hidden": 1,
    "label": "Opening Balances"
+  },
+  {
+   "fetch_from": "salary_structure.leave_encashment_amount_per_day",
+   "fetch_if_empty": 1,
+   "fieldname": "leave_encashment_amount_per_day",
+   "fieldtype": "Currency",
+   "label": "Leave Encashment Amount Per Day"
   }
  ],
  "is_submittable": 1,
