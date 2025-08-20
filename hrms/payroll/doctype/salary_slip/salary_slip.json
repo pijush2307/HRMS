@@ -57,6 +57,8 @@
   "earnings",
   "column_break_k1jz",
   "deductions",
+  "section_break_jgfy",
+  "accrued_benefits",
   "totals",
   "gross_pay",
   "base_gross_pay",
@@ -740,6 +742,17 @@
    "label": "Salary Withholding Cycle",
    "no_copy": 1,
    "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_jgfy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "accrued_benefits",
+   "fieldtype": "Table",
+   "label": "Accrued Benefits",
+   "options": "Employee Benefit Detail",
    "read_only": 1
   }
  ],
